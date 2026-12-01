@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoClasificador - IA</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Librerías de Teachable Machine -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image/dist/teachablemachine-image.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>EcoClasificador</h1>
+        <p>Inteligencia artificial para identificar residuos</p>
+    </header>
+
+    <main>
+        <h2>Identifica tu residuo</h2>
+        <p>Coloca un objeto frente a tu cámara.</p>
+
+        <button id="startButton" onclick="init()">
+            Iniciar cámara
+        </button>
+
+        <div id="webcam-container"></div>
+
+        <h2>Resultado del análisis</h2>
+        <div id="result">
+            Esperando objeto...
+        </div>
+
+        <div id="label-container"></div>
+
+        <div id="recommendation"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

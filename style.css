@@ -1,0 +1,65 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f7f2;
+    margin: 0;
+    text-align: center;
+    color: #263b2c;
+}
+
+header {
+    background: #176b45;
+    color: white;
+    padding: 25px;
+}
+
+main {
+    background: white;
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #0002;
+}
+
+button {
+    background: #218c58;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #176b45;
+}
+
+#webcam-container {
+    margin: 25px auto;
+}
+
+#webcam-container canvas {
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+#result {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 20px;
+    color: #176b45;
+}
+
+#label-container {
+    text-align: left;
+    margin: 20px;
+}
+
+#recommendation {
+    margin-top: 20px;
+    padding: 15px;
+    background: #e7f5e9;
+    border-radius: 10px;
+}
